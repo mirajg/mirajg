@@ -10,7 +10,7 @@ I'm a student and self-taught developer from Nepal 🇳🇵 who enjoys turning i
 - 🎯 Always learning, building, and improving
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mirajg&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mirajg&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" height="55" alt="Profile views" />
 </p>
 
 ## 🛠️ Tech Stack
