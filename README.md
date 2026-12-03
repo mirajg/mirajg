@@ -4,9 +4,9 @@
 
 I'm a student and self-taught developer from Nepal 🇳🇵 who enjoys turning ideas into real projects.
 
-- 💻 Building web applications
+- 💻 Building full-stack & interactive web applications
 - 🧠 Learning DSA & problem solving
-- 🚀 Exploring Next.js, Node.js & modern web technologies
+- 🚀 Exploring Next.js, TypeScript, Node.js & modern web technologies
 - 🎯 Always learning, building, and improving
 
 <p align="center">
@@ -18,41 +18,47 @@ I'm a student and self-taught developer from Nepal 🇳🇵 who enjoys turning i
 ### 💻 Languages & Core
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="HTML, CSS, JavaScript, TypeScript" />
 </p>
 
-Data Structures & Algorithms • Problem Solving
+`HTML` • `CSS` • `JavaScript` • `TypeScript` • `Data Structures & Algorithms` • `Problem Solving`
 
-### ⚡ Frameworks & Backend
+### ⚡ Frameworks, Backend & Real-Time
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,socketio" alt="React, Next.js, Node.js, Express, Socket.io" />
 </p>
 
-### 🗄️ Database & Tools
+`React` • `Next.js` • `Node.js` • `Express` • `WebSockets` • `Socket.io`
+
+### 🗄️ Database, Design & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,git,github" alt="MongoDB, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=mongodb,git,github,figma" alt="MongoDB, Git, GitHub, Figma" />
 </p>
 
-### 🎨 Creative & Animation
+`MongoDB` • `Git` • `GitHub` • `Figma`
+
+### 🎨 Creative, 3D & Media
 
 <p>
   <img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" />
   <img src="https://cdn.simpleicons.org/greensock/88CE02" height="48" alt="GSAP" />
 </p>
 
+`Three.js` • `GSAP` • `Video Editing` • `& More`
+
 ## 🚀 What I'm Working On
 
-- 🌐 Building full-stack web applications
+- 🌐 Building full-stack & real-time web applications
 - 🧩 Improving my DSA & competitive programming skills
-- ⚡ Learning advanced Next.js & backend development
+- ⚡ Mastering TypeScript, Next.js & scalable backend architecture
+- 🎨 Crafting interactive 3D web experiences & UI designs in Figma
 - 🤖 Exploring AI/ML, automation, and hardware projects
-- 📚 Continuously improving my programming fundamentals
 
 ## 🎬 Beyond Coding
 
-I also enjoy creating YouTube Shorts and experimenting with video editing.
+I also enjoy creating YouTube Shorts, storytelling through video editing, and experimenting with creative visuals.
 
 - 📺 YouTube: [PragatiPC](https://www.youtube.com/@PragatiPC)
 
